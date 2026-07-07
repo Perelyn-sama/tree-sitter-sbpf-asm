@@ -1,0 +1,22 @@
+{
+  "name": "tree-sitter-sbpf-asm",
+  "version": "0.1.0",
+  "description": "Tree-sitter grammar for Solana sBPF Assembly",
+  "main": "grammar.js",
+  "scripts": {
+    "generate": "tree-sitter generate",
+    "test": "tree-sitter test"
+  },
+  "devDependencies": {
+    "tree-sitter-cli": "^0.25.0"
+  },
+  "tree-sitter": [
+    {
+      "scope": "source.sbpf_asm",
+      "file-types": [
+        "s",
+        "sbpf"
+      ]
+    }
+  ]
+}

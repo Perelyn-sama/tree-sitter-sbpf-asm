@@ -1,0 +1,58 @@
+==================
+Basic instructions
+==================
+
+# entry
+entrypoint:
+  mov64 r1, 0
+  lddw r1, 0x1234
+  ldxdw r0, [r10 - 8]
+  stxdw [r10 - 8], r1
+  call sol_log_
+  exit
+
+---
+
+(source_file
+  (line_comment)
+  (label
+    name: (symbol))
+  (instruction
+    opcode: (opcode)
+    (operand_list
+      (operand
+        (register))
+      (operand
+        (number))))
+  (instruction
+    opcode: (opcode)
+    (operand_list
+      (operand
+        (register))
+      (operand
+        (number))))
+  (instruction
+    opcode: (opcode)
+    (operand_list
+      (operand
+        (register))
+      (operand
+        (memory_operand
+          base: (register)
+          offset: (number)))))
+  (instruction
+    opcode: (opcode)
+    (operand_list
+      (operand
+        (memory_operand
+          base: (register)
+          offset: (number)))
+      (operand
+        (register))))
+  (instruction
+    opcode: (opcode)
+    (operand_list
+      (operand
+        (symbol))))
+  (instruction
+    opcode: (opcode)))
